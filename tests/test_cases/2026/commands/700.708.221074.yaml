@@ -1,0 +1,18 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    TOYOTA_EOP: 0
+    TOYOTA_EOP_2: 0
+  response: '708056210740000'
+- expected_values:
+    TOYOTA_EOP: 94.6875
+    TOYOTA_EOP_2: 94.6875
+  response: 7080562107404BC
+- expected_values:
+    TOYOTA_EOP: 135.07812
+    TOYOTA_EOP_2: 135.07812
+  response: 7080562107406C1
+- expected_values:
+    TOYOTA_EOP: 274.29688
+    TOYOTA_EOP_2: 274.29688
+  response: 708056210740DB7

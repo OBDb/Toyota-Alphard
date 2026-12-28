@@ -1,0 +1,12 @@
+command_id: 7D2.7DA.220102
+test_cases:
+- expected_values:
+    TOYOTA_KEY_CYCLE: 2003
+  response: |-
+    7DA100A62010207D300
+    7DA2103533301000000
+- expected_values:
+    TOYOTA_KEY_CYCLE: 2003
+  response: |-
+    7DA100A62010207D300
+    7DA210CC71A01000000

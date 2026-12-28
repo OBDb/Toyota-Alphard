@@ -1,0 +1,26 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    TOYOTA_EWP_RPM: 150
+    TOYOTA_EWP_TARGET_VSS: 0
+  response: '708056210430006'
+- expected_values:
+    TOYOTA_EWP_RPM: 1075
+    TOYOTA_EWP_TARGET_VSS: 800
+  response: 70805621043202B
+- expected_values:
+    TOYOTA_EWP_RPM: 2800
+    TOYOTA_EWP_TARGET_VSS: 2725
+  response: 708056210436D70
+- expected_values:
+    TOYOTA_EWP_RPM: 2950
+    TOYOTA_EWP_TARGET_VSS: 3000
+  response: '708056210437876'
+- expected_values:
+    TOYOTA_EWP_RPM: 3175
+    TOYOTA_EWP_TARGET_VSS: 3200
+  response: 70805621043807F
+- expected_values:
+    TOYOTA_EWP_RPM: 2125
+    TOYOTA_EWP_TARGET_VSS: 6375
+  response: 70805621043FF55

@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221F5B|fc=1
+test_cases:
+- expected_values:
+    TOYOTA_SOC: 46.66667
+  response: 7DA04621F5B77
+- expected_values:
+    TOYOTA_SOC: 52.54902
+  response: 7DA04621F5B86
+- expected_values:
+    TOYOTA_SOC: 59.21569
+  response: 7DA04621F5B97

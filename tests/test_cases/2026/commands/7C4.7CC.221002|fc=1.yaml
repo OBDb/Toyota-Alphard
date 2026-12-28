@@ -1,0 +1,11 @@
+command_id: 7C4.7CC.221002|fc=1
+test_cases:
+- expected_values:
+    TOYOTA_AAT_7C4_V2: 22.17
+  response: 7CC0562100208A9
+- expected_values:
+    TOYOTA_AAT_7C4_V2: 23.63
+  response: 7CC05621002093B
+- expected_values:
+    TOYOTA_AAT_7C4_V2: 24.94
+  response: 7CC0562100209BE

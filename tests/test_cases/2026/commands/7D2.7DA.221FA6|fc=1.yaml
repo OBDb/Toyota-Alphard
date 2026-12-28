@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.221FA6|fc=1
+test_cases:
+- expected_values:
+    TOYOTA_DIST_1FA6: 33431.6
+    TOYOTA_ODO_1FA6: 33431.6
+  response: 7DA07621FA6000519EC
+- expected_values:
+    TOYOTA_DIST_1FA6: 33432.2
+    TOYOTA_ODO_1FA6: 33432.2
+  response: 7DA07621FA6000519F2
+- expected_values:
+    TOYOTA_DIST_1FA6: 33435.8
+    TOYOTA_ODO_1FA6: 33435.8
+  response: 7DA07621FA600051A16

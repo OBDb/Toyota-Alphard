@@ -1,0 +1,30 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 73.125
+  response: 70805621041A6B5
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 76.875
+  response: 70805621041A6BB
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 83.125
+  response: 70805621041A6C5
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 83.75
+  response: 70805621041A6C6
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 84.375
+  response: 70805621041A6C7
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 91.875
+  response: 70805621041A6D3
+- expected_values:
+    TOYOTA_ECT_IGN: 63.75
+    TOYOTA_ECT_INIT: 93.75
+  response: 70805621041A6D6

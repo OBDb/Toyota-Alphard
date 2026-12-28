@@ -1,0 +1,20 @@
+command_id: 700.708.221002
+test_cases:
+- expected_values:
+    TOYOTA_12V_V: 12.78805
+  response: 7080562100228EC
+- expected_values:
+    TOYOTA_12V_V: 12.81247
+  response: '708056210022900'
+- expected_values:
+    TOYOTA_12V_V: 12.82712
+  response: 70805621002290C
+- expected_values:
+    TOYOTA_12V_V: 12.832
+  response: '708056210022910'
+- expected_values:
+    TOYOTA_12V_V: 12.84176
+  response: '708056210022918'
+- expected_values:
+    TOYOTA_12V_V: 12.85153
+  response: '708056210022920'

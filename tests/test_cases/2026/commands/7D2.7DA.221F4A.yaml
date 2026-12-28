@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221F4A
+test_cases:
+- expected_values:
+    TOYOTA_ACC_PEDAL_POS_2: 45.88235
+  response: 7DA04621F4A75
+- expected_values:
+    TOYOTA_ACC_PEDAL_POS_2: 49.01961
+  response: 7DA04621F4A7D
+- expected_values:
+    TOYOTA_ACC_PEDAL_POS_2: 54.11765
+  response: 7DA04621F4A8A

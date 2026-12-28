@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.220103|fc=1
+test_cases:
+- expected_values:
+    TOYOTA_ODO_V2_RAW: 33431
+    TOYOTA_ODO_V2_V2_RAW: 33431
+    TOYOTA_ODO_V2_V2_UNIT: KM
+  response: 7DA0762010301008297
+- expected_values:
+    TOYOTA_ODO_V2_RAW: 33432
+    TOYOTA_ODO_V2_V2_RAW: 33432
+    TOYOTA_ODO_V2_V2_UNIT: KM
+  response: 7DA0762010301008298
+- expected_values:
+    TOYOTA_ODO_V2_RAW: 33435
+    TOYOTA_ODO_V2_V2_RAW: 33435
+    TOYOTA_ODO_V2_V2_UNIT: KM
+  response: 7DA076201030100829B

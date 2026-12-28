@@ -1,0 +1,30 @@
+command_id: 700.708.2210CD
+test_cases:
+- expected_values:
+    TOYOTA_LFP: 392.6
+    TOYOTA_LFPS: 392.6
+  response: 708056210CD8F56
+- expected_values:
+    TOYOTA_LFP: 401.9
+    TOYOTA_LFPS: 401.9
+  response: 708056210CD8FB3
+- expected_values:
+    TOYOTA_LFP: 415.8
+    TOYOTA_LFPS: 415.8
+  response: 708056210CD903E
+- expected_values:
+    TOYOTA_LFP: 417.3
+    TOYOTA_LFPS: 417.3
+  response: 708056210CD904D
+- expected_values:
+    TOYOTA_LFP: 421.2
+    TOYOTA_LFPS: 421.2
+  response: 708056210CD9074
+- expected_values:
+    TOYOTA_LFP: 432.7
+    TOYOTA_LFPS: 432.7
+  response: 708056210CD90E7
+- expected_values:
+    TOYOTA_LFP: 472.7
+    TOYOTA_LFPS: 472.7
+  response: 708056210CD9277
