@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221112
+test_cases:
+- expected_values:
+    TOYOTA_INVERTER_WATER_PMP: 47.9865
+  response: 7DA056211123D6C
+- expected_values:
+    TOYOTA_INVERTER_WATER_PMP: 48.34662
+  response: 7DA056211123DE2
+- expected_values:
+    TOYOTA_INVERTER_WATER_PMP: 48.36798
+  response: 7DA056211123DE9

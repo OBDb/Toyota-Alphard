@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.2210A1
+test_cases:
+- expected_values:
+    TOYOTA_RPM_V2: 1776
+    TOYOTA_TQ: 123.125
+  response: |-
+    7DA100C6210A186F083
+    7DA21BB030083D90400
+- expected_values:
+    TOYOTA_RPM_V2: 1947
+    TOYOTA_TQ: 80
+  response: |-
+    7DA100C6210A1879B82
+    7DA2178030082800400
+- expected_values:
+    TOYOTA_RPM_V2: 2759
+    TOYOTA_TQ: -2.375
+  response: |-
+    7DA100C6210A18AC77F
+    7DA21D804007FED0400

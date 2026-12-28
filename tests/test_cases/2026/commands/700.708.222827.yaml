@@ -1,0 +1,17 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    TOYOTA_ELECTRIC_WATER_PUMP: 160
+  response: '7080462282704'
+- expected_values:
+    TOYOTA_ELECTRIC_WATER_PUMP: 1080
+  response: 708046228271B
+- expected_values:
+    TOYOTA_ELECTRIC_WATER_PUMP: 1400
+  response: '7080462282723'
+- expected_values:
+    TOYOTA_ELECTRIC_WATER_PUMP: 2480
+  response: 708046228273E
+- expected_values:
+    TOYOTA_ELECTRIC_WATER_PUMP: 2880
+  response: '7080462282748'

@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221040
+test_cases:
+- expected_values:
+    TOYOTA_TRANSAXLE_OIL_T: 62
+  response: 7DA066210409D2066
+- expected_values:
+    TOYOTA_TRANSAXLE_OIL_T: 55
+  response: 7DA06621040A5105F
+- expected_values:
+    TOYOTA_TRANSAXLE_OIL_T: 55
+  response: 7DA06621040A5E05F

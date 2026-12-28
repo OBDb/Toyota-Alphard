@@ -1,0 +1,26 @@
+command_id: 700.708.221F3E
+test_cases:
+- expected_values:
+    TOYOTA_CAT_T_12: 250.9
+  response: 70805621F3E0B5D
+- expected_values:
+    TOYOTA_CAT_T_12: 373.2
+  response: 70805621F3E1024
+- expected_values:
+    TOYOTA_CAT_T_12: 402.4
+  response: 70805621F3E1148
+- expected_values:
+    TOYOTA_CAT_T_12: 415.9
+  response: 70805621F3E11CF
+- expected_values:
+    TOYOTA_CAT_T_12: 427.1
+  response: 70805621F3E123F
+- expected_values:
+    TOYOTA_CAT_T_12: 441.7
+  response: 70805621F3E12D1
+- expected_values:
+    TOYOTA_CAT_T_12: 517.5
+  response: 70805621F3E15C7
+- expected_values:
+    TOYOTA_CAT_T_12: 565.9
+  response: 70805621F3E17AB

@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.2215F7
+test_cases:
+- expected_values:
+    TOYOTA_12V_C: -3.90235
+  response: 7DA056215F77C01
+- expected_values:
+    TOYOTA_12V_C: 1.45731
+  response: 7DA056215F7817E
+- expected_values:
+    TOYOTA_12V_C: 1.89981
+  response: 7DA056215F781F2

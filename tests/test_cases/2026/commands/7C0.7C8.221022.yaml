@@ -1,0 +1,22 @@
+command_id: 7C0.7C8.221022
+test_cases:
+- expected_values:
+    TOYOTA_FLV: 13.35
+    TOYOTA_FUEL_LEVEL: 13.35
+  response: 7C8056210220537
+- expected_values:
+    TOYOTA_FLV: 21.24
+    TOYOTA_FUEL_LEVEL: 21.24
+  response: 7C805621022084C
+- expected_values:
+    TOYOTA_FLV: 21.28
+    TOYOTA_FUEL_LEVEL: 21.28
+  response: 7C8056210220850
+- expected_values:
+    TOYOTA_FLV: 21.74
+    TOYOTA_FUEL_LEVEL: 21.74
+  response: 7C805621022087E
+- expected_values:
+    TOYOTA_FLV: 28.33
+    TOYOTA_FUEL_LEVEL: 28.33
+  response: 7C8056210220B11

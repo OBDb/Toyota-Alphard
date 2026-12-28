@@ -1,0 +1,17 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31282
+  response: 7080562106C7A32
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31283
+  response: 7080562106C7A33
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31284
+  response: 7080562106C7A34
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31285
+  response: 7080562106C7A35
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31286
+  response: 7080562106C7A36

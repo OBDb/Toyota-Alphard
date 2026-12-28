@@ -1,0 +1,14 @@
+command_id: 700.708.221071
+test_cases:
+- expected_values:
+    TOYOTA_EXHAUST_VVT_TARGET_ANGLE_B1: 0
+  response: '708056210710000'
+- expected_values:
+    TOYOTA_EXHAUST_VVT_TARGET_ANGLE_B1: 7.61611
+  response: 70805621071030C
+- expected_values:
+    TOYOTA_EXHAUST_VVT_TARGET_ANGLE_B1: 9.74472
+  response: '7080562107103E6'
+- expected_values:
+    TOYOTA_EXHAUST_VVT_TARGET_ANGLE_B1: 17.41942
+  response: 7080562107106F8

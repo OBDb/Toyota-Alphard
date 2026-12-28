@@ -1,0 +1,14 @@
+command_id: 7C0.7C8.221021
+test_cases:
+- expected_values:
+    TOYOTA_BATTERY_VOLTAGE: 12.6
+    TOYOTA_BATTERY_VOLTAGE_7C0: 12.6
+  response: 7C8046210217E
+- expected_values:
+    TOYOTA_BATTERY_VOLTAGE: 12.7
+    TOYOTA_BATTERY_VOLTAGE_7C0: 12.7
+  response: 7C8046210217F
+- expected_values:
+    TOYOTA_BATTERY_VOLTAGE: 13.1
+    TOYOTA_BATTERY_VOLTAGE_7C0: 13.1
+  response: 7C80462102183
