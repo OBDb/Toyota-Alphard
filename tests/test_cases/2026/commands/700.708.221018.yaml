@@ -7,6 +7,9 @@ test_cases:
     TOYOTA_INJECTOR_PORT: 5.285
   response: 7080562101814A5
 - expected_values:
+    TOYOTA_INJECTOR_PORT: 5.452
+  response: 70805621018154C
+- expected_values:
     TOYOTA_INJECTOR_PORT: 6.192
   response: '708056210181830'
 - expected_values:

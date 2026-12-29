@@ -9,6 +9,10 @@ test_cases:
     TOYOTA_EWP_TARGET_VSS: 800
   response: 70805621043202B
 - expected_values:
+    TOYOTA_EWP_RPM: 2625
+    TOYOTA_EWP_TARGET_VSS: 2500
+  response: '708056210436469'
+- expected_values:
     TOYOTA_EWP_RPM: 2800
     TOYOTA_EWP_TARGET_VSS: 2725
   response: 708056210436D70

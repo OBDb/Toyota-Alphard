@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     TOYOTA_EXHAUST_VVT_OCV_CONTROL_DUTY: 45.47189
   response: 708056210621D1A
+- expected_values:
+    TOYOTA_EXHAUST_VVT_OCV_CONTROL_DUTY: 45.60616
+  response: 708056210621D30

@@ -7,6 +7,9 @@ test_cases:
     TOYOTA_INTAKE_VVT_TARGET_ANGLE_B1: 29.99577
   response: 7080562106F0C00
 - expected_values:
+    TOYOTA_INTAKE_VVT_TARGET_ANGLE_B1: 38.56878
+  response: 7080562106F0F6E
+- expected_values:
     TOYOTA_INTAKE_VVT_TARGET_ANGLE_B1: 44.33945
   response: 7080562106F11BD
 - expected_values:

@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     TOYOTA_DIST_SINCE_BAT_DISC: 31286
   response: 7080562106C7A36
+- expected_values:
+    TOYOTA_DIST_SINCE_BAT_DISC: 31574
+  response: 7080562106C7B56
