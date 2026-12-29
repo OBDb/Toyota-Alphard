@@ -7,5 +7,8 @@ test_cases:
     TOYOTA_INJ_VOL: 3.58094
   response: 708056210172CC3
 - expected_values:
+    TOYOTA_INJ_VOL: 3.68688
+  response: '708056210172E16'
+- expected_values:
     TOYOTA_INJ_VOL: 3.9325
   response: '708056210173128'
